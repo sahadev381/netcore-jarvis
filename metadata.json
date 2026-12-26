@@ -1,0 +1,6 @@
+{
+  "name": "NetCore Jarvis",
+  "description": "3D holographic command center for an AI agentic ISP managing 9 departments, optical fiber network twin, live technician dispatch, and natural Nepali-English voice orchestration.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
